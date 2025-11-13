@@ -3,14 +3,16 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build-css": "sass --quiet-deps scss:css"
+    "build-css": "sass --no-source-map scss:css"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "bootstrap": "^5.3.8",
-    "sass": "^1.94.0"
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "sass": "^1.62.1"
   }
 }
